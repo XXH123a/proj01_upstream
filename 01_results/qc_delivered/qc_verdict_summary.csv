@@ -1,0 +1,12 @@
+Category,Metric,Observed,Threshold,Rule,Observed_Display,Status,Action_If_Abnormal,Diagnostic_Reason
+Capture / Indexing,Valid Barcodes,0.973938245923873,0.75,>= 75%,97.4%,PASS,合格放行,指标正常
+Library Integrity,Valid UMI Sequences,0.9992634893362706,0.75,>= 75%,99.9%,PASS,合格放行,指标正常
+Sequencing Quality,Q30 Barcodes,0.9407601736482748,0.8,>= 80%,94.1%,PASS,合格放行,指标正常
+Sequencing Quality,Q30 UMI,0.9271925644230364,0.8,>= 80%,92.7%,PASS,合格放行,指标正常
+Sequencing Quality,Q30 RNA Read,0.9022755118070688,0.65,>= 65%,90.2%,PASS,合格放行,指标正常
+Ambient RNA / Cell Integrity,Reads in Cells,0.9562221596365036,0.7,>= 70%,95.6%,PASS,合格放行,指标正常
+Reference / Degradation,Transcriptome Mapped,0.8144444916403044,0.3,>= 30%,81.4%,PASS,合格放行,指标正常
+Depth Sufficiency,Sequencing Saturation,0.7078969468474241,0.6,>= 60%,70.8%,PASS,合格放行,指标正常
+Cell Recovery,Estimated Cells,1221.0,500.0,>= 500,"1,221",PASS,合格放行,指标正常
+Sequencing Depth,Mean Reads per Cell,54547.0,20000.0,">= 20,000","54,547",PASS,合格放行,指标正常
+Transcript Complexity,Median Genes per Cell,3290.0,500.0,>= 500,"3,290",PASS,合格放行,指标正常

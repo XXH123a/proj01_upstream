@@ -1,0 +1,13 @@
+# Raw sequencing files and runtime logs
+00_rawdata/
+logs/
+
+# Ignore heavy Cell Ranger intermediates, keep delivery-grade QC outputs
+01_results/*
+!01_results/qc_delivered/
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
