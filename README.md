@@ -1,6 +1,6 @@
 # 10x 单细胞转录组上游定量与交付级自动化质控判定工具 (scRNA-seq Upstream Quantification & QC Decision Tool)
 
-本项目打通从 10x Genomics 原始测序下机文件（FASTQ）到合格单细胞表达矩阵的上游全链路：使用 `Cell Ranger`（`GRCh38-2024-A`、`Include Introns = true`）完成高效定量，并针对官方 `qc_report.html` 交互网页不便批量对比与客户交付的痛点，开发了一套轻量级 Python 自动化重绘与多指标联合诊断工具，自动输出 300 DPI 出版级静态图件与“合格交付 / 重上机 / 加测 / 重建库”可执行处置报告。
+本项目打通从 10x Genomics 原始测序下机文件（FASTQ）到合格单细胞表达矩阵的上游全链路：使用 `Cell Ranger`（`GRCh38-2024-A`、`Include Introns = true`）完成高效定量，并针对官方 `qc_report.html` 交互网页不便批量对比与客户交付的痛点，开发了一套轻量级 Python 自动化重绘与多指标联合判定工具，自动输出 300 DPI 出版级静态图件与“合格交付 / 重上机 / 加测 / 重建库”可执行处置报告。
 
 ---
 
@@ -45,7 +45,7 @@
 proj01_upstream/
 ├── 02_scripts/
 │   ├── run_cellranger.sh                  # 参数化 Cell Ranger 定量脚本
-│   └── generate_cellranger_qc_report.py   # 300 DPI 重绘与多指标因果诊断工具
+│   └── generate_cellranger_qc_report.py   # 300 DPI 重绘与多指标因果判定工具
 ├── 01_results/qc_delivered/               # 交付级图件与决策报告（原始大文件已通过 .gitignore 隔离）
 │   ├── 01_barcode_rank_and_cell_qc.png
 │   ├── 02_sequencing_mapping_qc_dashboard.png
