@@ -45,7 +45,7 @@
 proj01_upstream/
 ├── 02_scripts/
 │   ├── run_cellranger.sh                  # 参数化 Cell Ranger 定量脚本
-│   └── generate_cellranger_qc_report.py   # 300 DPI 重绘与多指标因果判定工具
+│   └── generate_cellranger_qc_report.py   # 300 DPI 重绘与多指标联合归因判定工具
 ├── 01_results/qc_delivered/               # 交付级图件与决策报告（原始大文件已通过 .gitignore 隔离）
 │   ├── 01_barcode_rank_and_cell_qc.png
 │   ├── 02_sequencing_mapping_qc_dashboard.png
